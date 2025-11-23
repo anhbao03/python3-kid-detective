@@ -1,0 +1,58 @@
+{
+  "questions": [
+    {
+      "type": "animals",
+      "image": "images/cat.jpg",
+      "answers": ["Cat", "Dog", "Bird"],
+      "correct": "Cat"
+    },
+    {
+      "type": "fruit",
+      "image": "images/apple.jpg",
+      "answers": ["Banana", "Apple", "Orange"],
+      "correct": "Apple"
+    },
+    {
+      "type": "shape",
+      "image": "images/circle.png",
+      "answers": ["Square", "Triangle", "Circle"],
+      "correct": "Circle"
+    },
+    {
+      "type": "animals",
+      "image": "images/dog.jpg",
+      "answers": ["Cat", "Dog", "Rabbit"],
+      "correct": "Dog"
+    },
+    {
+      "type": "fruit",
+      "image": "images/banana.jpg",
+      "answers": ["Banana", "Apple", "Grape"],
+      "correct": "Banana"
+    },
+    {
+      "type": "shape",
+      "image": "images/square.png",
+      "answers": ["Circle", "Square", "Triangle"],
+      "correct": "Square"
+    },
+    {
+      "type": "animals",
+      "image": "images/bird.jpg",
+      "answers": ["Bird", "Fish", "Butterfly"],
+      "correct": "Bird"
+    },
+    {
+      "type": "fruit",
+      "image": "images/orange.jpg",
+      "answers": ["Lemon", "Orange", "Peach"],
+      "correct": "Orange"
+    },
+    {
+      "type": "shape",
+      "image": "images/triangle.png",
+      "answers": ["Triangle", "Rectangle", "Pentagon"],
+      "correct": "Triangle"
+    }
+  ]
+}
